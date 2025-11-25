@@ -2,18 +2,28 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ruhul Arif - Personal Portfolio</title>
+    <title>Ruhul Arif Portfolio</title>
+
+    <!-- Box Icons -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- ScrollReveal -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!-- Typed.js -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
     <link rel="stylesheet" href="style.css" />
-    <script src="script.js" defer></script>
   </head>
 
   <body>
-    <!-- Header Section -->
+    <!-- Header -->
     <header class="header">
-      <a href="#" class="logo">Ruhul</a>
-
+      <a class="logo">Ruhul Arif</a>
       <i class="bx bx-menu" id="menu-icon"></i>
 
       <nav class="navbar">
@@ -30,111 +40,122 @@
       <div class="home-content">
         <h3>Hello, It's Me</h3>
         <h1>Ruhul Arif</h1>
-        <h3>And I'm a <span>Full-Stack Developer</span></h3>
+        <h3>And I'm a <span class="multiple-text"></span></h3>
+
         <p>
-          I build responsive websites and full-stack applications using
-          <strong>Python, Django, HTML, CSS, Bootstrap, and JavaScript.</strong>
+          A passionate frontend developer skilled in Python, Django, HTML, CSS,
+          Bootstrap and JavaScript. I love creating clean, responsive and
+          user-friendly websites.
         </p>
 
         <div class="social-media">
-          <a href="https://www.linkedin.com/in/ruhularif9" target="_blank"
-            >LinkedIn</a
-          >
-          <a href="https://www.instagram.com/ruhul.arif9" target="_blank"
-            >Instagram</a
-          >
+          <a href="https://www.linkedin.com/in/ruhularif9" target="_blank">
+            <i class="bx bxl-linkedin"></i>
+          </a>
+
+          <a href="https://www.instagram.com/ruhul.arif9" target="_blank">
+            <i class="bx bxl-instagram"></i>
+          </a>
+
+          <a href="https://twitter.com/" target="_blank">
+            <i class="bx bxl-twitter"></i>
+          </a>
         </div>
 
-        <!-- Resume Link Added Here -->
         <a
           href="https://drive.google.com/file/d/1Uz5gk5msac8r8isMurxhVPWI7Ib4q_os/view?usp=drive_link"
-          class="btn"
           target="_blank"
+          class="btn"
         >
           Download Resume
         </a>
       </div>
 
       <div class="home-img">
-        <img src="images/profile.png" alt="Ruhul Profile Image" />
+        <img src="images/profile.jpg" alt="Profile Image" />
       </div>
     </section>
 
     <!-- About Section -->
     <section class="about" id="about">
       <div class="about-img">
-        <img src="images/about.png" alt="" />
+        <img src="images/about.jpg" alt="About Image" />
       </div>
 
       <div class="about-content">
-        <h2 class="heading">About <span>Me</span></h2>
-        <h3>Full-Stack Developer</h3>
+        <h2 class="heading">About Me</h2>
+        <h3>Frontend Developer</h3>
         <p>
-          I'm <strong>Ruhul Arif</strong>, a passionate developer skilled in
-          Python, Django, HTML, CSS, Bootstrap, and JavaScript. I enjoy building
-          clean, user-friendly, and responsive websites and full-stack
-          applications.
+          I specialize in building modern, responsive and accessible web
+          interfaces. My goal is to create smooth and simple user experiences
+          using HTML, CSS, JavaScript, Bootstrap and Django. I enjoy solving
+          real-world problems through clean design and well-structured code.
         </p>
-
-        <a href="#contact" class="btn">Contact Me</a>
       </div>
     </section>
 
-    <!-- Skills Section -->
+    <!-- Services / Skills -->
     <section class="services" id="services">
-      <h2 class="heading">My <span>Skills</span></h2>
+      <h2 class="heading">My Skills</h2>
 
       <div class="services-container">
         <div class="services-box">
-          <h3>Front-End Development</h3>
+          <i class="bx bx-code-alt"></i>
+          <h3>Frontend Development</h3>
           <p>
-            HTML, CSS, Bootstrap, JavaScript for building responsive UI and
-            clean user experiences.
+            Skilled in creating responsive UI using HTML, CSS, JavaScript and
+            Bootstrap.
           </p>
         </div>
 
         <div class="services-box">
-          <h3>Back-End Development</h3>
-          <p>
-            Python and Django for creating secure and powerful backend services
-            & APIs.
-          </p>
+          <i class="bx bx-laptop"></i>
+          <h3>Django Development</h3>
+          <p>Building dynamic web applications using Python-Django.</p>
         </div>
 
         <div class="services-box">
-          <h3>Full-Stack Projects</h3>
-          <p>
-            Experience in connecting frontend + backend, deploying apps, and
-            managing full workflows.
-          </p>
+          <i class="bx bx-mobile-alt"></i>
+          <h3>Responsive Design</h3>
+          <p>Ensuring websites work smoothly across all devices.</p>
         </div>
       </div>
     </section>
 
-    <!-- Projects Section -->
+    <!-- Portfolio Section -->
     <section class="portfolio" id="portfolio">
-      <h2 class="heading">Latest <span>Projects</span></h2>
+      <h2 class="heading">My Projects</h2>
 
       <div class="portfolio-container">
         <div class="portfolio-box">
-          <img src="images/project1.png" alt="Project 1" />
+          <img src="images/project1.jpg" alt="" />
           <div class="portfolio-layer">
             <h4>Project 1</h4>
-            <p>
-              My latest responsive website built using Python, Django, and
-              front-end technologies.
-            </p>
+            <p>Responsive frontend website.</p>
           </div>
         </div>
 
         <div class="portfolio-box">
-          <img src="images/project2.png" alt="Project 2" />
+          <img src="images/project2.png" alt="" />
           <div class="portfolio-layer">
             <h4>Project 2</h4>
-            <p>
-              Full-stack project showcasing advanced functionality and modern
-              UI.
-            </p>
+            <p>Full-stack Django application.</p>
+          </div>
+        </div>
+
+        <div class="portfolio-box">
+          <img src="images/project3.jpg" alt="" />
+          <div class="portfolio-layer">
+            <h4>Project 3</h4>
+            <p>Interactive UI component.</p>
+          </div>
+        </div>
+
+        <div class="portfolio-box">
+          <img src="images/project4.jpg" alt="" />
+          <div class="portfolio-layer">
+            <h4>Project 4</h4>
+            <p>Frontend interface with animations.</p>
           </div>
         </div>
       </div>
@@ -142,7 +163,7 @@
 
     <!-- Contact Section -->
     <section class="contact" id="contact">
-      <h2 class="heading">Contact <span>Me</span></h2>
+      <h2 class="heading">Contact Me</h2>
 
       <form action="#">
         <div class="input-box">
@@ -156,12 +177,22 @@
         </div>
 
         <textarea cols="30" rows="10" placeholder="Your Message"></textarea>
+
         <input type="submit" value="Send Message" class="btn" />
       </form>
     </section>
 
+    <!-- Footer -->
     <footer class="footer">
-      <p>© 2025 Ruhul Arif | All Rights Reserved</p>
+      <div class="footer-text">
+        <p>© 2025 Ruhul Arif | All Rights Reserved</p>
+      </div>
+
+      <div class="footer-iconTop">
+        <a href="#home"><i class="bx bx-up-arrow-alt"></i></a>
+      </div>
     </footer>
+
+    <script src="script.js"></script>
   </body>
 </html>
