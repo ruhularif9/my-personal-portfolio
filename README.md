@@ -1,25 +1,31 @@
-# Responsive-personal_portfolio
-This repository contains the code for my personal portfolio website built using HTML, CSS, and JavaScript. The portfolio showcases my skills, projects, and accomplishments, providing a glimpse into my professional journey.
+# My Personal Portfolio Website
 
-# Live Demo
-https://shreya6360.github.io/Responsive-personal_portfolio/ 
+This is my personal portfolio website built using HTML, CSS, and JavaScript.  
+The website showcases my skills, projects, and background in a simple and responsive layout.
 
+## Live Demo
+(Add your deployment link here once hosted)
 
-# Prerequisites
-Before you begin, ensure you have met the following requirements: 
- 
-Git must be installed on your operating system.
+## Tech Stack
+HTML  
+CSS  
+JavaScript  
+Responsive Web Design
 
-# Run Locally
-To run this project locally, run this command on your git bash:
+## Features
+Responsive design  
+Smooth scrolling  
+Clean and modern layout  
+Projects section  
+About Me and Skills section  
+Contact section  
+Fast loading
 
-Linux and macOS:
+## Run Locally
 
-sudo git clone https://github.com/shreya6360/Responsive-personal_portfolio.git 
+git clone https://github.com/ruhularif9/my-personal-portfolio.git  
+cd my-personal-portfolio  
+code .
 
-Windows:
-
-git clone https://github.com/shreya6360/Responsive-personal_portfolio.git 
-
-# License
-This project is free to use and does not contains any license.
+## License
+This project is free to use for personal and educational purposes.
